@@ -1,0 +1,394 @@
+.frame{
+    display: flex; /* 讓下一層水平排列 */
+}
+
+body{
+    padding: 0;
+    margin: 0;
+}
+
+.uptitle{
+    display: flex;
+    position: relative;
+    background-color: black;
+    align-items: center;
+    height: 90px;
+    width: 100%;
+    flex: none;  /* 固定配置 */
+    margin: 0;
+    z-index: 10;
+}
+
+.uptitleleft{
+    justify-content: left;
+    color: white;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    align-content: center; 
+    padding-left: 8%;   /**** 響應式設計要改 ****/
+}
+
+a{
+    color: inherit; /* 繼承父元素的文字顏色 */
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.uptitleright{
+    display: flex;
+    justify-content: flex-end;
+    flex: auto;
+    color: white;
+    font-size: 25%;
+    align-items: center;
+    margin-right: 5px;
+    padding-right: 5%;
+}
+
+.signin{
+    background: #4c5fd5;
+    color: white;
+    height: 50px;
+    width: 130px;
+    font-size: 25px;
+    text-align: center;  /* 文字在框框內左右置中 */ 
+    align-content: center;  /* 文字在框框內上下置中 */
+    border-radius: 10px;  /* 讓矩形變圓角 */
+    cursor: pointer;
+}
+
+.submit{
+    background: black;
+    color: white;
+    height: 50px;
+    width: 230px;
+    font-size: 25px;
+    text-align: center;  /* 文字在框框內左右置中 */ 
+    align-content: center;  /* 文字在框框內上下置中 */
+    border-radius: 10px;  /* 讓矩形變圓角 */
+    cursor: pointer;
+    border: solid, 1px;
+    margin-right: 10px;
+}
+
+.search{
+    background: white;
+    color: black;
+    height: 50px;
+    width: 230px;
+    font-size: 20px;
+    align-content: center;  /* 文字在框框內上下置中 */
+    border-radius: 10px;  /* 讓矩形變圓角 */
+    cursor: text;
+    border: 0px;
+    margin-right: 15px;
+    padding: 20px;
+}
+
+.desktop-menu{
+    display: block;
+    display: flex;
+}
+
+.mobile-menu{
+    display: flex;
+    display: none;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.mobile-menu img { /* 選取 .mobile-menu 裡面的所有圖片 */
+    color: white;
+    width: 30px; 
+    height: 30px; 
+    object-fit: contain; /* 讓圖片完整顯示在給定的寬高內，不裁切 */
+    /* 如果你希望圖片填滿空間並可能裁切，可以使用 object-fit: cover; */
+    margin-right: 10px;
+}
+
+.clicksearch{
+    display: none;
+    position: absolute;
+    width: 88%;
+    height: 90px;
+    background-color: white;
+    padding-left: 6%;
+    padding-right: 6%;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    align-items: center;
+    z-index: 20;
+}
+
+.clicksearch-left{
+    display: flex;
+    flex-grow: 1;
+    width: 75%;
+    height: 30px;
+    padding: 15px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: 1px solid;
+}
+
+.clicksearch-right{
+    display: flex;
+    margin-left: 15px;
+    border: 0;
+    background-color: transparent;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.clickcatagory{
+    display: none;
+    position: absolute;
+    background-color: black;
+    color: white;
+    width: 100%;
+    height: 170px;
+    text-align: center;
+    justify-items: center;
+    align-content: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-top: 1px solid #bfc0d2;
+    z-index: 20;
+}
+
+.clickcatagory-text{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+.clickcatagory-line{
+    background-color: #bfc0d2;
+    width: 50%;
+    margin: 20px;
+    font-weight: 10px;
+    height: 1px;
+    border: none;
+}
+
+.question-place{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #dadbf1;
+    height: 200px;
+    width: 100%;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    justify-content: center;
+    z-index: 10;
+}
+
+.help{
+    color: black;
+    font-size: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.search-container{
+    display: flex;
+    justify-items: center;
+    background: white;
+    color: black;
+    height: 60px;
+    width: 60%;
+    align-content: center;  /* 文字在框框內上下置中 */
+    border-radius: 3px;  /* 讓矩形變圓角 */
+    border: 1px solid;
+}
+
+.secondsearch{
+    flex: auto;
+    height: 100%;
+    border: none;
+    font-size: 20px;
+    padding: 20px;
+    cursor: text;
+}
+
+.arrow{
+    color: black;
+    width: 50px;
+    font-size: 30px;
+    justify-content: center;
+    align-content: center;
+}
+
+.picture-place{
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 75px;
+    padding-right: 70px;
+    gap: 40px 15px;
+    justify-content: center;
+}
+
+.picture-placepart{
+    display: flex;
+    width: 48%;
+    max-width: 500px;
+}
+
+.picture-place img{
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin-right: 40px;
+    margin-bottom: 200px;
+}
+
+.picture-placeright{
+    width: 100%;
+    margin-top: 20px;
+}
+
+.picture-placetitle{
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 30px;
+    width: 85%;
+}
+
+.picture-placetext{
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 30px;
+    width: 85%;
+}
+
+.picture-placemore{
+    font-size: 20px;
+    color: #4c5fd5;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 85%;
+}
+
+.footback{
+    background-color: black;
+    width: 100%;
+    height: fit-content;
+    padding-bottom: 50px;
+    
+}
+
+.footer{
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.foottext{
+    margin-top: 50px;
+    margin-right: 15px;
+    width: 20%;
+}
+
+.foottext-title{
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 10px;
+}
+
+.foottext-choice{
+    color: white;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.margin{
+    margin-bottom: 5px;
+}
+
+.secondfooter{
+    background-color: black;
+    width:100%;
+    height: fit-content;
+    padding: 50px;
+}
+
+.copyright{
+    color: white;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 60%;
+    margin-top: 50px;
+
+}
+
+.copyright img{
+    background-color: white; 
+    border-radius: 10px; 
+    width: 35px; 
+    height: 35px; 
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.fixedbutton{
+    position: fixed;
+    background-color: #4c5fd5;
+    color: white;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 45.96px;
+    width: 108.63px;
+    border-radius: 50px;
+    border: 0px;
+    right: 20px;
+    bottom: 15px;
+    cursor: pointer;
+}
+
+@media (max-width: 1200px) {
+    /* 螢幕小於1200px進行切換 */
+    .desktop-menu{
+        display: none;
+    }
+    .mobile-menu{
+        display: flex;
+    }
+}
+
+@media (max-width: 990px) {
+    .foottext{
+        width:45%
+    }
+}
+
+@media (max-width: 770px) {
+    .picture-place {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .picture-placepart{
+        width: 85%;
+    }
+    .copyright{
+        margin-left: 10%;
+    }
+}
+
+@media (max-width: 680px) {
+    .help{
+        font-size: 40px;
+    }
+    .secondsearch{
+        width: 80%;
+    }
+}
+
+@media (max-width: 208px) {
+    .footttext{
+        width: 95%;
+    }
+}

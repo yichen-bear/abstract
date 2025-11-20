@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Abstract</title>
+        <link rel="stylesheet" href="abstract.css">
+        <script src="abstract.js"></script>
+    </head>
+    <body>
+        <header class="uptitle">
+            <div class="clicksearch">
+                <input type="text" class="clicksearch-left" name="clicksearch" placeholder="Search">
+                <button class="clicksearch-right" onclick="hideSearch()">X</button>
+            </div>
+            <div class="uptitleleft">
+                <a href="https://www.goabstract.com/" 
+                   id="abstract"
+                   onmouseover="colorDark()"
+                   onmouseout="colorDarkback()">Abstract </a>
+                 | 
+                <a href=" " 
+                   id="center"
+                   onmouseover="showUnderline()"
+                   onmouseout="hideUnderline()">Help Center</a>
+            </div>
+            <div class="uptitleright"> 
+                <div class="desktop-menu">
+                    <input type="search" class="search" name="1A" placeholder="Search">
+                    <div class="submit">Submit a request</div>
+                    <div class="signin">Sign in</div>
+                </div>
+                <div class="mobile-menu">
+                    <img src="./picture/search (1).png" 
+                         alt="search" 
+                         onclick="showSearch()" 
+                         onmouseover="bigSearch()" 
+                         onmouseout="smallSearch()" 
+                         id="search">
+                    <img src="./picture/category.png" 
+                         alt="list"
+                         onclick="toggleCatagory()"
+                         id="showcata">
+                    <img src="./picture/clickcatagory.png" 
+                         alt="clickhide"
+                         onclick="toggleCatagory()"
+                         style="display: none; width: 26px; height: 26px;"
+                         id="hidecata">
+                </div>
+            </div>
+        </header>
+        <header class="clickcatagory">
+            <a href="https://help.goabstract.com/hc/en-us/articles/360050382291-Contact-Support" class="clickcatagory-text">
+                Submit a request
+            </a>
+            <hr class="clickcatagory-line">
+            <div class="clickcatagory-text">
+                Sign in
+            </div>
+        </header>
+
+        <!-- 2nd part -->
+        <div class="question-place">
+            <div class="help">How can we help?</div>
+            <div class="search-container" 
+                 onmouseover="colorChangein()"
+                 onmouseout="colorChangeout()">
+                <input type="search" class="secondsearch" name="2A" placeholder="Search">
+                <div class="arrow" 
+                     onmouseover="colorChangein()"
+                     onmouseout="colorChangeout()">→</div>
+            </div>
+        </div>
+
+        <br><br><br><br><br>
+
+        <!-- 3rd part -->
+        <div class="picture-place">
+            <!--第一組-->
+            <div class="picture-placepart">
+                <img src="./picture/picture1.png" alt="use">
+                <div class="picture-placeright">
+                    <div class="picture-placetitle">Using Abstract</div>
+                    <div class="picture-placetext">Abstract lets you manage, version, and document your designs in one place.</div>
+                    <a href="https://help.goabstract.com/hc/en-us/categories/360005436612-Using-Abstract" class="picture-placemore">
+                        Learn More →
+                    </a>
+                </div>
+            </div>
+            <!--第二組-->
+            <div class="picture-placepart">
+                <img src="./picture/picture2.png" alt="manage">
+                <div class="picture-placeright">
+                    <div class="picture-placetitle">Manage your account</div>
+                    <div class="picture-placetext">Configure your account settings, such as your email, profile details, and password.</div>
+                    <a href="https://help.goabstract.com/hc/en-us/categories/360005436612-Using-Abstract" class="picture-placemore">
+                        Learn More →
+                    </a>
+                </div>
+            </div>
+            <!--第三組-->
+            <div class="picture-placepart">
+                <img src="./picture/picture3.png" alt="puzzle">
+                <div class="picture-placeright">
+                    <div class="picture-placetitle">Manage organizations, teams, and projects</div>
+                    <div class="picture-placetext">Use Abstract organizations, teams, and projects to organize your people and your work.</div>
+                    <a href="https://help.goabstract.com/hc/en-us/categories/360005436612-Using-Abstract" class="picture-placemore">
+                        Learn More →
+                    </a>
+                </div>
+            </div>
+            <!--第四組-->
+            <div class="picture-placepart">
+                <img src="./picture/picture4.png" alt="money">
+                <div class="picture-placeright">
+                    <div class="picture-placetitle">Manage billing</div>
+                    <div class="picture-placetext">Change subscriptions and payment details.</div>
+                    <a href="https://help.goabstract.com/hc/en-us/categories/360005436612-Using-Abstract" class="picture-placemore">
+                        Learn More →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <br><br><br><br><br>
+
+        <!-- 4th part -->
+        <footer class="footback">
+            <div class="footer">
+                <div class="foottext">
+                    <div class="foottext-title">Abstract</div>
+                    <div class="foottext-choice">
+                        <div class="margin"><a href="https://app.abstract.com/start-branches-trial">Start Trial</a></div>
+                        <div class="margin"><a href="https://www.abstract.com/pricing">Pricing</a></div>
+                    </div>
+                </div>
+                <div class="foottext">
+                    <div class="foottext-title">Resources</div>
+                    <div class="foottext-choice">
+                        <div class="margin"><a href="https://www.abstract.com/blog">Blog</a></div>
+                        <div class="margin"><a href="https://www.abstract.com/help">Help Center</a></div>
+                        <div class="margin"><a href="https://status.abstract.com/">Status</a></div>
+                    </div>
+                </div>
+                <div class="foottext">
+                    <div class="foottext-title">Community</div>
+                    <div class="foottext-choice">
+                        <div class="margin"><a href="https://twitter.com/goabstract">Twitter</a></div>
+                        <div class="margin"><a href="https://facebook.com/Abstract/">Facebook</a></div>
+                        <div class="margin"><a href="https://www.linkedin.com/company/17950473/">Linkedln</a></div>
+                        <div class="margin"><a href="https://www.abstract.com/podcast">Podcast</a></div>
+                    </div>
+                </div>
+                <div class="foottext">
+                    <div class="foottext-title">Company</div>
+                    <div class="foottext-choice">
+                        <div class="margin"><a href="https://www.abstract.com/about">About Us</a></div>
+                        <div class="margin" style="margin-bottom: 30px;"><a href="https://www.goabstract.com/careers">Careers</a></div>
+                    </div>
+                    <div class="foottext-title" style="font-size: 16px;">Contact Us</div>
+                    <a href="info@goabstract.com" class="foottext-choice">info@goabstract.com</a>
+                </div>
+            </div>
+            <div class="copyright">
+                    <div><img src="./picture/logo.png" alt="logo"></div>
+                    <div>© Copyright 2025</div>
+                    <div>Abstract Studio Design, Inc.</div>
+                    <div>All rights reserved</div>
+            </div>
+        </footer>
+        <button class="fixedbutton">
+            👌 Help
+        </button>
+
+
+    </body>
+</html>
